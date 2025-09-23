@@ -57,6 +57,19 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        medical: {
+          green: "hsl(var(--medical-green))",
+          "green-light": "hsl(var(--medical-green-light))",
+          "green-dark": "hsl(var(--medical-green-dark))",
+        },
+        clinical: {
+          gray: "hsl(var(--clinical-gray))",
+          "gray-light": "hsl(var(--clinical-gray-light))",
+        },
+        warm: {
+          accent: "hsl(var(--warm-accent))",
+          "accent-light": "hsl(var(--warm-accent-light))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
