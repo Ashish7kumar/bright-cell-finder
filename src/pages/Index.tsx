@@ -3,7 +3,7 @@ import { ImageUpload } from '@/components/ImageUpload';
 import { AnalysisResults } from '@/components/AnalysisResults';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
-import { Brain, Shield, Zap, Activity } from 'lucide-react';
+import { Brain, Shield, Zap } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 
 interface AnalysisResult {
@@ -78,23 +78,6 @@ const Index = () => {
 
   return (
     <div className="min-h-screen bg-gradient-clinical">
-      {/* Header */}
-      <header className="bg-card border-b border-border shadow-clinical">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
-                <Activity className="h-6 w-6 text-primary-foreground" />
-              </div>
-              <div>
-                <h1 className="text-2xl font-bold text-foreground">MedScan AI</h1>
-                <p className="text-sm text-muted-foreground">Breast Cancer Ultrasound Analysis</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </header>
-
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {!selectedFile && !results && (
           <>
